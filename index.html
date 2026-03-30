@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Home Boys Hostel | Premium Student Living</title>
+    <meta name="description" content="Premium, modern student hostel with glassmorphism design, vibrant atmosphere, and world-class facilities.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons (for easy icons) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Page Loader -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader"></div>
+        <div class="loader-text">HAPPY HOME BOYS</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Decorative Floating 3D Graphic -->
+    <div class="floating-graphic-container">
+        <img src="abstract_3d_glow_shape_png_1774861122476.png" class="floating-graphic" alt="Design Element">
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Right Side Dot Navigation -->
+    <div id="dot-nav" class="dot-nav"></div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-top-btn"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <svg viewBox="0 0 100 100" class="logo-icon">
+                    <path d="M10,45 L50,10 L90,45 L90,90 L10,90 Z" fill="none" stroke="#dc2626" stroke-width="8"/>
+                    <path d="M35,65 Q50,75 65,65" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="35" cy="45" r="4" fill="#1e1b4b"/>
+                    <circle cx="65" cy="45" r="4" fill="#1e1b4b"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-text-happy">Happy</span>
+                    <span class="logo-text-main">Home BOYS H<span class="stylized-o">o</span>steL</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-extra">
+                <a href="#contact" class="btn-book-nav">Book Now</a>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="images/hero.png" alt="Modern Hostel Lounge">
+                <div class="hero-content">
+                    <h1 class="reveal-text">Experience Modern <span>Student Living</span></h1>
+                    <p class="reveal-text delay-1">Happy Home Boys Hostel offers high-end facilities with a vibrant community designed for your academic success.</p>
+                    <div class="hero-btns reveal-text delay-2">
+                        <a href="#rooms" class="btn-primary">View Rooms</a>
+                        <a href="#about" class="btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container grid-2">
+            <div class="about-image scroll-reveal left">
+                <div class="image-wrapper glass">
+                    <img src="images/gallery.png" alt="Hostel Environment">
+                </div>
+            </div>
+            <div class="about-text scroll-reveal right">
+                <span class="section-subtitle">Since 2024</span>
+                <h2 class="section-title">A Space Crafted for <span>Success & Comfort</span></h2>
+                <p>Welcome to Happy Home Boys Hostel, where we redefine student accommodation. Our mission is to provide more than just a room; we provide a community where you can grow, socialise, and excel.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="bi bi-shield-check"></i>
+                        <span>24/7 Security</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-wifi"></i>
+                        <span>Turbo Internet</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-person-check"></i>
+                        <span>Student Care</span>
+                    </div>
+                </div>
+                <button class="btn-primary">Our Story</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms section-padding bg-light">
+        <div class="container text-center">
+            <span class="section-subtitle">Accommodation</span>
+            <h2 class="section-title">Our Premium <span>Room Types</span></h2>
+            <div class="room-grid">
+                <!-- 1 Sharing -->
+                <div class="room-card glass scroll-reveal bottom">
+                    <div class="room-img">
+                        <img src="images/room1.png" alt="1 Sharing Room">
+                        <div class="room-tag">Premium</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>1 Sharing (Single)</h3>
+                        <p>Fully furnished private room with high-end furniture and individual study zone.</p>
+                        <ul class="room-features">
+                            <li><i class="bi bi-check2"></i> AC / Cooler</li>
+                            <li><i class="bi bi-check2"></i> 1000 RS Security Deposit</li>
+                            <li><i class="bi bi-check2"></i> Cleaning Service</li>
+                        </ul>
+                        <div class="room-footer">
+                            <span class="price">8300 RS<span>/mo</span></span>
+                            <button class="btn-sm">Book UI</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2 Sharing -->
+                <div class="room-card glass scroll-reveal bottom delay-1">
+                    <div class="room-img">
+                        <img src="images/room2.png" alt="2 Sharing Room">
+                        <div class="room-tag">Luxury</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>2 Sharing (Double)</h3>
+                        <p>Spacious shared room with separate cupboards and individual desks.</p>
+                        <ul class="room-features">
+                            <li><i class="bi bi-check2"></i> AC / Cooler</li>
+                            <li><i class="bi bi-check2"></i> 1000 RS Security Deposit</li>
+                            <li><i class="bi bi-check2"></i> High-Speed WiFi</li>
+                        </ul>
+                        <div class="room-footer">
+                            <span class="price">7300 RS<span>/mo</span></span>
+                            <button class="btn-sm">Book UI</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3 Sharing -->
+                <div class="room-card glass scroll-reveal bottom delay-2">
+                    <div class="room-img">
+                        <img src="images/room3.png" alt="3 Sharing Room">
+                        <div class="room-tag">Comfort</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>3 Sharing (Triple)</h3>
+                        <p>Perfect balance of social life and privacy for three roommates.</p>
+                        <ul class="room-features">
+                            <li><i class="bi bi-check2"></i> Common Balcony</li>
+                            <li><i class="bi bi-check2"></i> 1000 RS Security Deposit</li>
+                            <li><i class="bi bi-check2"></i> Daily Housekeeping</li>
+                        </ul>
+                        <div class="room-footer">
+                            <span class="price">6800 RS<span>/mo</span></span>
+                            <button class="btn-sm">Book UI</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 4 Sharing -->
+                <div class="room-card glass scroll-reveal bottom">
+                    <div class="room-img">
+                        <img src="images/room4.png" alt="4 Sharing Room">
+                        <div class="room-tag">Value</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>4 Sharing (Quad)</h3>
+                        <p>High-end quad sharing space with vibrant student community vibes.</p>
+                        <ul class="room-features">
+                            <li><i class="bi bi-check2"></i> Shared Storage</li>
+                            <li><i class="bi bi-check2"></i> 1000 RS Security Deposit</li>
+                            <li><i class="bi bi-check2"></i> All Utilities Incl.</li>
+                        </ul>
+                        <div class="room-footer">
+                            <span class="price">6300 RS<span>/mo</span></span>
+                            <button class="btn-sm">Book UI</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5 Sharing -->
+                <div class="room-card glass scroll-reveal bottom delay-1">
+                    <div class="room-img">
+                        <img src="images/room5.png" alt="5 Sharing Room">
+                        <div class="room-tag">Budget</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>5 Sharing (Dorm)</h3>
+                        <p>Affordable premium living with all modern hostel facilities included.</p>
+                        <ul class="room-features">
+                            <li><i class="bi bi-check2"></i> Large Common Area</li>
+                            <li><i class="bi bi-check2"></i> 1000 RS Security Deposit</li>
+                            <li><i class="bi bi-check2"></i> Access to Gaming Zone</li>
+                        </ul>
+                        <div class="room-footer">
+                            <span class="price">6000 RS<span>/mo</span></span>
+                            <button class="btn-sm">Book UI</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle">Amenities</span>
+            <h2 class="section-title">Everything You Need <span>To Excel</span></h2>
+            <div class="facility-grid">
+                <div class="facility-card scroll-reveal zoom">
+                    <i class="bi bi-wifi"></i>
+                    <h3>High-Speed WiFi</h3>
+                    <p>Gigabit internet across the campus for seamless research.</p>
+                </div>
+                <div class="facility-card scroll-reveal zoom delay-1">
+                    <i class="bi bi-cup-hot"></i>
+                    <h3>Gourmet Dining</h3>
+                    <p>Nutritious and delicious meals served thrice a day.</p>
+                </div>
+                <div class="facility-card scroll-reveal zoom delay-2">
+                    <i class="bi bi-fan"></i>
+                    <h3>Full Air Conditioning</h3>
+                    <p>Keep cool even in the peak of summer with efficient AC.</p>
+                </div>
+                <div class="facility-card scroll-reveal zoom delay-3">
+                    <i class="bi bi-droplet"></i>
+                    <h3>Laundry Service</h3>
+                    <p>Hassle-free laundry and dry-cleaning services.</p>
+                </div>
+                <div class="facility-card scroll-reveal zoom delay-4">
+                    <i class="bi bi-shield-lock"></i>
+                    <h3>Biometric Security</h3>
+                    <p>Advanced security with biometric entrance and CCTV.</p>
+                </div>
+                <div class="facility-card scroll-reveal zoom delay-5">
+                    <i class="bi bi-controller"></i>
+                    <h3>Gaming Zone</h3>
+                    <p>De-stress with PS5, Pool Table, and indoor games.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding bg-light">
+        <div class="container text-center">
+            <span class="section-subtitle">Vibe Check</span>
+            <h2 class="section-title">Life at <span>Happy Home Boys</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal bottom">
+                    <img src="images/gallery.png" alt="Gallery 1">
+                </div>
+                <div class="gallery-item scroll-reveal bottom delay-1">
+                    <img src="images/hero.png" alt="Gallery 2">
+                </div>
+                <div class="gallery-item scroll-reveal bottom delay-2">
+                    <img src="images/facility.png" alt="Gallery 3">
+                </div>
+                <div class="gallery-item scroll-reveal bottom">
+                    <img src="images/room1.png" alt="Gallery 4">
+                </div>
+                <div class="gallery-item scroll-reveal bottom delay-1">
+                    <img src="images/room2.png" alt="Gallery 5">
+                </div>
+                <div class="gallery-item scroll-reveal bottom delay-2">
+                    <img src="images/gallery.png" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle">Testimonials</span>
+            <h2 class="section-title">What Our <span>Students Say</span></h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass scroll-reveal left">
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>"The owner is awesome and truly listens. Food is better compared to surrounding places and the maintenance is strong. A solid choice for students!"</p>
+                    <div class="user">
+                        <h4>Ayush Singh</h4>
+                        <span>Local Guide</span>
+                    </div>
+                </div>
+                <div class="testimonial-card glass scroll-reveal right">
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>"Great variety of 1, 2, 3, and 4 sharing rooms. Food quality is good, with authentic spicy flavors that are perfect for those who enjoy South Indian cuisine."</p>
+                    <div class="user">
+                        <h4>Akilon Swain</h4>
+                        <span>Local Guide</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Common <span>Questions</span></h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <h3>Is there a curfew time?</h3>
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, for security reasons, we have a curfew of 10:30 PM. However, special permissions can be obtained for academic requirements or emergencies.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are utilities included in the rent?</h3>
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All basic utilities including Water, Electricity, and High-Speed WiFi are fully included in your monthly rent. There are no hidden charges.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a visitor policy?</h3>
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Visitors are allowed in the common lounge area until 7:00 PM. For security, visitors are not permitted in the room sections.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container grid-2">
+            <div class="contact-info scroll-reveal left">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Have Questions? <span>Contact Us</span></h2>
+                <p>We are here to help you choose the best room. Let's talk about your future home.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <i class="bi bi-geo-alt"></i>
+                        <div>
+                            <h4>Our Address</h4>
+                            <p>Srinivasa Nagar, Ameerpet, Hyderabad, Telangana 500038</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="bi bi-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@happyhomes-hostel.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 000-1234</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper glass scroll-reveal right">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="room_type" id="room_type">
+                            <option value="" disabled selected>Select Room Type</option>
+                            <option value="single">Single Room</option>
+                            <option value="double">Double Sharing</option>
+                            <option value="triple">Triple Sharing</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Send Message</button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid-4">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                     <div class="logo-text">
+                        <span class="logo-text-happy">Happy</span>
+                        <span class="logo-text-main">Home BOYS H<span class="stylized-o">o</span>steL</span>
+                    </div>
+                </a>
+                <p>Premium student living with a focus on success, security, and community. Join us today.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#rooms">Room Types</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Stay updated with our latest offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email">
+                    <button type="submit"><i class="bi bi-send"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Happy Home Boys Hostel. All rights reserved. Designed for excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
